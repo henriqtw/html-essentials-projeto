@@ -48,26 +48,28 @@ body {
     height: 10px;
     background: #ffffff;
     margin: 40px auto;
-    width: 1000px;
+    width: 600px;
 }
 
 .cidades {
     max-width: 940px;
     margin: 0 auto;
     padding: 60px 24px 80px;
-    width: 959w;
-height: 3300px;
+    height: 3300px;
     background-color: #fff;
+    border-radius: 10px;
 }
 
 nav {
-    background: var(--card-bg);
+    background: #fff;
     border-bottom: 1px solid;
     display: flex;
     justify-content: center;
     gap: 0;
     top: 0;
+    position: sticky;
     z-index: 100;
+
 }
 
 nav a {
@@ -76,7 +78,7 @@ nav a {
     font-weight: 700;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    color: var(--muted);
+    color: #000;
     text-decoration: none;
     padding: 16px 28px;
     border-bottom: 2px solid transparent;
